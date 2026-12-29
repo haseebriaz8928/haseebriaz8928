@@ -22,7 +22,7 @@ I'm particularly interested in **automation, scripting, cybersecurity, and techn
 ### 🌐 Connect With Me
 
 - **Portfolio:** [haseebsec.netlify.app](https://haseebsec.netlify.app/)
-- **LinkedIn:** [Muhammad Abdul Haseeb](https://www.linkedin.com/in/muhammad-abdul-haseeb-74a571444)
+- **LinkedIn:** [Muhammad Abdul Haseeb](https://www.linkedin.com/in/muhammad-abdul-haseeb-pk)
 - **Medium:** [Read my articles](https://medium.com/@muhammad-abdul-haseeb)
 - **Email:** haseebriaz8928@gmail.com
 
